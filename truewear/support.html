@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueWear — Support</title>
+<style>
+  body { font: 16px/1.6 -apple-system, system-ui, sans-serif; max-width: 42em; margin: 2em auto; padding: 0 1em; color: #111; }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.15em; margin-top: 1.6em; }
+  .meta { color: #666; font-size: .9em; }
+  code { background: #f2f2f2; padding: .05em .3em; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>TrueWear — Support</h1>
+<p class="meta">A multi-bike component wear ledger. Last updated 2026-11-30.</p>
+
+<h2>What does TrueWear do?</h2>
+<p>It tracks how far each part on each bike has gone. Add a bike, add its chain, cassette, brake pads, tires and cables, then log your rides. Every part gets its own distance, interval, wear bar and replacement history. It is a ledger, not a GPS ride recorder.</p>
+
+<h2>How do I set it up?</h2>
+<ol>
+  <li>In <strong>Garage</strong>, add a bike and choose road, mountain or commuter.</li>
+  <li>In <strong>Components</strong>, add each part. Enter the bike odometer when the part was installed — if it went on at 1,800 km, enter 1,800.</li>
+  <li>Enter an interval. The chain comes pre-filled with 2,500 km; every other part starts at 0 (no threshold) because there is no universal kilometre life for it.</li>
+  <li>In <strong>Log</strong>, add each ride's distance. Only rides for that bike advance its parts.</li>
+</ol>
+
+<h2>Why does a part say “Due soon” or “Replace now”?</h2>
+<p>Wear is the bike's current odometer minus the odometer at install. The effective interval is your interval multiplied by the service factor. At 80% of that interval the part says <strong>Due soon</strong>; at 100% or more it says <strong>Replace now</strong>. A part with no interval says <strong>No threshold</strong> and is never counted as healthy.</p>
+
+<h2>What is the service factor?</h2>
+<p>1.00× uses the interval exactly as entered. Use below 1.00 for wet, gritty, loaded or high-power use, and above 1.00 for clean, dry, light use. The range is 0.5–2.0×. It is a calibration, not a guarantee.</p>
+
+<h2>Where do the numbers come from?</h2>
+<p>Chain replacement is defined by measured elongation: 0.5% for 11–13-speed chains, 0.75% for 5–10-speed and 1.0% for single-speed (Park Tool). The pre-filled 2,500 km is only a reminder to check with a gauge, inside the 1,500–3,000 km range reported for trail use (MTB Magazine); Cycling UK reports 1,500–3,000 miles for a 10-speed chain and also stresses elongation over distance. Cassettes, brake pads, tires and cables have no universal kilometre life, so TrueWear ships no default for them.</p>
+
+<h2>Is this a safety certification?</h2>
+<p>No. Intervals are planning estimates. Terrain, load, weather, cleaning, lubrication and riding style change part life by a large margin. Inspect brake pads, tires, rotors, rims and cables physically, and replace anything damaged, cracked, contaminated or worn to its manufacturer's limit regardless of what the odometer says.</p>
+
+<h2>What is free and what is Pro?</h2>
+<p>Free: one bike, five components, ride logging and the full wear display. Pro (one-time $4.99, no subscription): unlimited bikes, unlimited components, CSV export of components, rides and maintenance history, and the full service record. Restore Purchases is on the paywall and works across devices signed in to the same Apple ID.</p>
+
+<h2>How does CSV export work?</h2>
+<p>Pro exports a CSV with fixed headers, RFC 4180 escaping and ISO 8601 (UTC) dates. Distances are always in kilometres, even if you display miles. The file opens in a spreadsheet, or can be handed to a shop.</p>
+
+<h2>I switched to miles. Did my data change?</h2>
+<p>No. Everything is stored in kilometres and converted only for display and entry. Switching units never changes the ledger.</p>
+
+<h2>My numbers look wrong</h2>
+<p>Check the odometer reading entered at installation first. If it is higher than the bike's current total, the app refuses to calculate and asks you to fix the log. Also check that rides were logged against the right bike.</p>
+
+<h2>Contact</h2>
+<p>Email: <a href="mailto:798234158@qq.com">798234158@qq.com</a> — include the bike, component, install odometer, current odometer and interval, and we will reproduce it. We answer within 48 hours.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</body>
+</html>
