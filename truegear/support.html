@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueGear — Support</title>
+<style>
+  body { font: 16px/1.6 -apple-system, system-ui, sans-serif; max-width: 42em; margin: 2em auto; padding: 0 1em; color: #111; }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.15em; margin-top: 1.6em; }
+  .meta { color: #666; font-size: .9em; }
+  code { background: #f2f2f2; padding: .05em .3em; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>TrueGear — Support</h1>
+<p class="meta">RC brushless gearing, rollout and target-speed reverse solve. Last updated 2026-11-30.</p>
+
+<h2>How do I get a useful number?</h2>
+<ol>
+  <li>Enter the spur and pinion tooth counts from the gears on the car.</li>
+  <li>Enter the internal ratio from the car's manual (1.0 for a direct-drive/pan car).</li>
+  <li>Measure the mounted, inflated tire diameter — not the bare carcass.</li>
+  <li>Enter the motor KV and the battery cell count, then pick nominal or full-charge voltage.</li>
+</ol>
+
+<h2>Why is the app's speed higher than my GPS?</h2>
+<p>The result is theoretical. It assumes no tire slip, no drivetrain loss, a pack held at the chosen voltage, and a tire that does not grow at speed. Real speed is lower, especially on loose surfaces and as the pack sags. Use the number to compare gearing, not as a promise.</p>
+
+<h2>What is FDR and rollout?</h2>
+<p>Final drive ratio is <code>internal ratio × spur ÷ pinion</code>; it is how many times the motor turns per wheel revolution. Rollout is <code>tire circumference ÷ FDR</code>; it is how far the car moves per motor revolution, which is useful when tire sizes change.</p>
+
+<h2>How does reverse solve work?</h2>
+<p>Pro inverts the speed equation for your target mph, shows the required final drive ratio and the ideal pinion, then rounds to the nearest whole tooth and shows the speed that pinion actually gives. Tooth counts are whole numbers, so the achieved speed is usually a little above or below the target.</p>
+
+<h2>What is free and what is Pro?</h2>
+<p>Free: forward calculation, one saved setup, all result rows. Pro (one-time $3.99, no subscription): target-speed reverse solve and unlimited saved setups. Restore Purchases is on the paywall and works across devices signed in to the same Apple ID.</p>
+
+<h2>My numbers look wrong</h2>
+<p>Check the internal ratio first; it is the most common mistake. Then confirm the tire diameter is the mounted tire and that the tooth counts are for the gears actually installed. The app bundles no manufacturer gear tables, by design.</p>
+
+<h2>Contact</h2>
+<p>Email: <a href="mailto:798234158@qq.com">798234158@qq.com</a> — include the car, spur/pinion, internal ratio, tire diameter, KV and cell count, and we will reproduce it. We answer within 48 hours.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</body>
+</html>
