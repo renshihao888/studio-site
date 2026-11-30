@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueTension — Support</title>
+<style>
+  body { font: 16px/1.6 -apple-system, system-ui, sans-serif; max-width: 42em; margin: 2em auto; padding: 0 1em; color: #111; }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.15em; margin-top: 1.6em; }
+  .meta { color: #666; font-size: .9em; }
+</style>
+</head>
+<body>
+<h1>TrueTension — Support</h1>
+<p class="meta">Stringbed tension estimates and a stringer's ledger for tennis, badminton and squash.</p>
+
+<h2>What does TrueTension actually measure?</h2>
+<p>It listens to the sound of a tapped stringbed, finds the fundamental frequency with an on-device FFT, and converts it to an <em>average</em> stringbed tension using T = 4 μ L² f². For a stringbed, L is the equivalent length √A, where A is the head area. It cannot separate mains from crosses, and it is not a laboratory tension meter.</p>
+
+<h2>How accurate is the number?</h2>
+<p>It depends on the input and the handling. The biggest source of absolute error is the string's linear density (μ). If you enter a measured g/m, the physics is as good as the frequency estimate. If you let the app estimate μ from gauge and material, the value is marked <strong>ESTIMATE</strong> and can differ by roughly 10–20%. Tap location, frame clamping, background noise and tap force also move the reading. Measure the same spot 2–3 times and compare the trend.</p>
+
+<h2>How do I measure linear density (g/m)?</h2>
+<p>Weigh a known length of the string on a kitchen scale, then divide grams by metres. A 2 m off-cut is usually enough: 3.4 g over 2.0 m = 1.70 g/m. Enter that value and choose <em>Measured g/m</em> in the job editor. It is the single best upgrade to your absolute readings.</p>
+
+<h2>Why is there no built-in list of strings?</h2>
+<p>Public manufacturer pages for tennis and badminton strings list gauge and set length, but generally not linear density. Rather than invent per-model numbers, TrueTension ships no manufacturer-specific g/m table. Use a measured value, or accept the clearly-labelled geometric estimate. If you have a published source for a string, email it and we will consider adding it with a citation.</p>
+
+<h2>How does the decay curve work?</h2>
+<p>Each stringing job gets its own readings. The app fits T(t) = T₀ · e^(−k t) by least squares on ln(T) versus days, then reports T₀, half-life, 30-day loss and R². Readings on the same day are averaged. At least two different days are required. A restring starts a new job, so a curve never mixes two stringbeds.</p>
+
+<h2>What does Pro unlock?</h2>
+<p>Unlimited customers and racquet profiles, the tension-decay trend and fit, string length and mass estimates, and CSV export. Pro is a one-time $4.99 purchase — no subscription.</p>
+
+<h2>I bought Pro on another device. How do I restore?</h2>
+<p>Open the About tab → Restore Purchases, signed in with the same Apple ID. Pro is tied to your Apple ID; there is no subscription.</p>
+
+<h2>The microphone does not work.</h2>
+<p>Check iOS Settings → TrueTension → Microphone. If the app says no input is available, you may be in an environment without a microphone (some simulators); try a real device. You can still use the ledger and manual tension calculation without the microphone. If the reading is unstable, move away from background noise, hold the frame still, and tap the same spot with a fingernail or pick.</p>
+
+<h2>How do I delete my data?</h2>
+<p>The ledger is local. Use About → Delete all local data, or delete the app. We do not hold a server copy.</p>
+
+<h2>Refunds</h2>
+<p>Purchases are billed by Apple; refund requests go through Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+<h2>Contact</h2>
+<p>Email: <a href="mailto:798234158@qq.com">798234158@qq.com</a> — we answer within 48 hours and read every App Store review. If a published source disagrees with the app, tell us and we will publish the correction with credit.</p>
+<p><a href="privacy.html">Privacy policy</a> — the app collects no data and makes no network requests.</p>
+</body>
+</html>
