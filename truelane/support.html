@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueLane — Support</title>
+<style>
+  body { font: 16px/1.6 -apple-system, system-ui, sans-serif; max-width: 42em; margin: 2em auto; padding: 0 1em; color: #111; }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.15em; margin-top: 1.6em; }
+  .meta { color: #666; font-size: .9em; }
+  .notice { background: #fff4e5; border-left: 4px solid #e65100; padding: .7em 1em; margin: 1.2em 0; font-weight: 600; }
+  code { background: #f2f2f2; padding: .05em .3em; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>TrueLane — Support</h1>
+<p class="meta">Frame-by-frame finish-line review and a race results ledger. Last updated 2026-11-30.</p>
+
+<div class="notice">Estimate, not an official timing system. TrueLane is for training, school meets, club races and community events.</div>
+
+<h2>What does TrueLane do?</h2>
+<p>It records the finish line with the phone camera, stores each frame's presentation timestamp, lets you draw the finish line on the video, and lets you step through the clip and mark the exact frame where each runner's torso crosses. Those marks become times, places and a CSV ledger. It is not a stopwatch, GPS timer or certified photo-finish system.</p>
+
+<h2>Quick start</h2>
+<ol>
+  <li><strong>Races → +</strong>, name the event and enter the distance.</li>
+  <li><strong>Record finish line</strong>: fix the phone so the whole line is in frame, start recording before the first runner arrives, and stop after the last finisher.</li>
+  <li><strong>Add finish line</strong>: drag both ends across the lane on a video frame.</li>
+  <li><strong>Review &amp; mark finishers</strong>: step to the crossing frame and tap <strong>Mark finisher</strong>. Repeat for every finisher; mark the same frame twice for a tie.</li>
+  <li><strong>Export CSV</strong> (Pro) to share the results.</li>
+</ol>
+
+<h2>How is the time calculated?</h2>
+<p>Every camera frame arrives with a presentation timestamp from the device clock. TrueLane stores those timestamps beside the video and rebases them so the first recorded frame is <code>0:00.000</code>. The time for a mark is the marked frame's timestamp minus the first frame's timestamp. At 60 fps the gap between frames is about 16.7 ms; at 30 fps it is about 33.3 ms. The review screen shows the cadence the camera actually delivered.</p>
+
+<h2>Why is it 30 fps instead of 60?</h2>
+<p>The app asks the camera for the best format it exposes, preferring 60 fps at a sensible resolution. Some cameras, lighting conditions or thermal states do not sustain 60. TrueLane measures the real cadence and reports it; it does not pretend a 30 fps clip has 16 ms resolution. You can still time at 30 fps (about 33 ms per frame) and the app shows that resolution next to the video.</p>
+
+<h2>There is no start gun. Is that a problem?</h2>
+<p>Yes, for official results. TrueLane has no gun input, so time runs from the first recorded frame. Start the recording at the start signal. For a sanctioned competition, use certified fully automatic timing equipment; TrueLane is an estimate.</p>
+
+<h2>How do ties work?</h2>
+<p>If two or more finishers are marked on the same frame, they share a place and the next place skips: 1, 1, 3. That is the usual track convention.</p>
+
+<h2>What is in the CSV?</h2>
+<p>Fixed headers: event, date, distance_m, place, bib, athlete, time, time_seconds, frame_index, frames, measured_fps, resolution_ms, estimate_notice. Fields follow RFC 4180; dates are UTC; times have six decimal places. Every row repeats “Estimate, not an official timing system”, and the filename ends with <code>estimate-not-official.csv</code>.</p>
+
+<h2>What is free and what is Pro?</h2>
+<p>Free keeps one event, one finish line and the complete timing flow. Pro is a one-time $4.99 purchase: unlimited events, multiple finish-line calibrations, CSV export and history comparison. No subscription. Restore Purchases is on the paywall and works across devices signed in to the same Apple ID.</p>
+
+<h2>The camera will not start</h2>
+<p>Open <strong>Settings → TrueLane → Camera</strong> and allow access. The simulator has no camera; recording requires a real iPhone. If another app is using the camera, close it and reopen TrueLane.</p>
+
+<h2>How accurate is it?</h2>
+<p>Accuracy is limited by the measured frame interval, the phone's rolling shutter, lens distortion, the camera angle, the distance from the line and the human marking decision. Fix the phone square to the line and as close as the lane allows. A dropped frame is a gap in the record, not a wrong clock; the remaining timestamps stay true and the app reports estimated gaps.</p>
+
+<h2>Does it upload my video?</h2>
+<p>No. There is no account, server, analytics or cloud sync. Video, timestamps, calibrations and results stay on the device; deleting an event deletes its video. The app does not recognise faces or bib numbers.</p>
+
+<h2>Contact</h2>
+<p>Email: <a href="mailto:798234158@qq.com">798234158@qq.com</a> — include the event distance, the measured fps and the frame number, and we will reproduce it. We answer within 48 hours.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</body>
+</html>
