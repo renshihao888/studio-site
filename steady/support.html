@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steady — Support</title>
+<style>
+  body { font: 16px/1.6 -apple-system, system-ui, sans-serif; max-width: 42em; margin: 2em auto; padding: 0 1em; color: #111; }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.15em; margin-top: 1.6em; }
+  .meta { color: #666; font-size: .9em; }
+  .notice { background: #fff4e5; border-left: 4px solid #e65100; padding: .7em 1em; margin: 1.2em 0; font-weight: 600; }
+  code { background: #f2f2f2; padding: .05em .3em; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>Steady — Support</h1>
+<p class="meta">A calm caffeine log with a daily budget and a last-cup cutoff. Last updated 2026-12-02.</p>
+
+<div class="notice">Wellness log, not medical advice. Caffeine values and the half-life model are estimates; ask a health professional about your own caffeine use.</div>
+
+<h2>What does Steady do?</h2>
+<p>It logs each drink in milligrams, shows how much of your daily limit is left, and computes the time of your last cup so the caffeine can fade before bedtime. History shows a seven-day chart, streaks and averages. It is not a medical device and gives no dosage advice.</p>
+
+<h2>Quick start</h2>
+<ol>
+  <li>On first launch, pick the drinks you usually have, set a daily limit and your bedtime.</li>
+  <li>Tap a quick-add button on <strong>Today</strong> to log a drink. Long-press to change the mg or time.</li>
+  <li>Watch the ring for your remaining mg and the "Last cup by" line for your cutoff.</li>
+  <li>Open <strong>History</strong> for the week chart, streak and 30-day calendar.</li>
+</ol>
+
+<h2>How is the last-cup cutoff calculated?</h2>
+<p>A dose decays by half every half-life (default 5 hours, adjustable 3–7 h). Steady solves for the time when a typical 95 mg drink would fall to about 50 mg by your bedtime: <code>cutoff = bedtime − half-life × log2(95/50)</code>. It is a rough model: real metabolism varies with genetics, medication, liver function, pregnancy and many other factors. Treat it as a helpful nudge, not a guarantee about sleep.</p>
+
+<h2>Where do the milligram values come from?</h2>
+<p>Built-in drinks use published reference values from the FDA and Mayo Clinic (for example brewed coffee 95 mg, espresso 63 mg, cold brew 155 mg, black tea 47 mg, energy drink 160 mg). Brands and serving sizes vary, so edit any drink in <strong>Settings → Manage Drinks</strong> to match what you actually drink. See <strong>About</strong> in the app for the full source list.</p>
+
+<h2>Why 400 mg?</h2>
+<p>400 mg per day is the FDA's guidance for healthy adults as a level not generally associated with negative effects. It is a default, not a recommendation: set your own limit (200, 300, 400 or custom) in Settings. Steady shows when you go over; it never encourages you to reach the limit.</p>
+
+<h2>What is free and what is Pro?</h2>
+<p>Free includes logging, the daily ring, the cutoff time, history charts, streaks and all built-in drinks. Pro is a one-time $4.99 purchase: the full caffeine curve and weekly report, custom drinks, cutoff reminders and CSV export. No subscription. <strong>Restore Purchases</strong> on the paywall works across devices signed in to the same Apple ID.</p>
+
+<h2>The cutoff reminder did not fire</h2>
+<p>Open <strong>Settings → Steady → Notifications</strong> and allow notifications. The reminder is a local notification scheduled at the cutoff time; if your bedtime or half-life changes, reopen the app so it can reschedule. Focus modes, Do Not Disturb and Low Power Mode can affect delivery.</p>
+
+<h2>Is my data uploaded?</h2>
+<p>No. There is no account, server, analytics or cloud sync. Logs and settings stay on the device; deleting the app removes all of them.</p>
+
+<h2>Contact</h2>
+<p>Email: <a href="mailto:798234158@qq.com">798234158@qq.com</a> — include your iPhone model and iOS version and we will reproduce the issue. We answer within 48 hours.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</body>
+</html>
